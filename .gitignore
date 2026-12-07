@@ -1,0 +1,17 @@
+data/orders.json
+data/policy.json
+__pycache__/
+.pytest_cache/
+.env
+# Personal generated data
+data/orders.json
+data/policy.json
+
+# Python environment and cache
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Secrets
+.env
